@@ -1,0 +1,1132 @@
+[
+ {
+  "slug": "skyrus",
+  "name": "Skyrus",
+  "title": "Skyrus Pro",
+  "lead": [],
+  "credits": [
+   "Art-director: Pavel Petukhov",
+   "Designer: Aidar Dugarov",
+   "Developer: Vladimir Radionovsky"
+  ],
+  "cover": {
+   "src": "skyrus-01.jpg",
+   "L": 1920,
+   "S": 1000,
+   "vimeo": "1207807332"
+  },
+  "rows": [
+   {
+    "type": "equal",
+    "items": [
+     {
+      "w": 675,
+      "h": 767.4,
+      "size": "half",
+      "src": "skyrus-02.jpg",
+      "L": 942,
+      "S": 942
+     },
+     {
+      "w": 675,
+      "h": 767.4,
+      "size": "half",
+      "src": "skyrus-03.jpg",
+      "L": 942,
+      "S": 942
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 776.3,
+      "size": "full",
+      "src": "skyrus-04.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 690,
+      "size": "full",
+      "src": "skyrus-05.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 776.3,
+      "size": "full",
+      "src": "skyrus-06.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 690,
+      "size": "full",
+      "src": "skyrus-07.jpg",
+      "L": 1912,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 1248.2,
+      "size": "full",
+      "src": "skyrus-08.jpg",
+      "L": 1696,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 776.3,
+      "size": "full",
+      "src": "skyrus-09.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 776.3,
+      "size": "full",
+      "src": "skyrus-10.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "equal",
+    "items": [
+     {
+      "w": 675,
+      "h": 767.4,
+      "size": "half",
+      "src": "skyrus-11.jpg",
+      "L": 942,
+      "S": 942
+     },
+     {
+      "w": 675,
+      "h": 767.4,
+      "size": "half",
+      "src": "skyrus-12.jpg",
+      "L": 942,
+      "S": 942
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 776.3,
+      "size": "full",
+      "src": "skyrus-13.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 776.3,
+      "size": "full",
+      "src": "skyrus-14.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 776.3,
+      "size": "full",
+      "src": "skyrus-15.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 776.3,
+      "size": "full",
+      "src": "skyrus-16.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 690,
+      "size": "full",
+      "src": "skyrus-17.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 776.3,
+      "size": "full",
+      "src": "skyrus-18.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 690,
+      "size": "full",
+      "src": "skyrus-19.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   }
+  ],
+  "text": [
+   "Development of an industry brand for an AI-solutions developer specializing in automation of drilling, casing running, and oil and gas production.",
+   "The solution included a positioning strategy built on the uniqueness of the algorithms and the role of a pioneer in digitalization, along with a futuristic visual identity: a logo combining symbols of drilling, partnership, and observation, a contrasting color palette, modern typography, and generative imagery for digital communications. The outcome was a recognizable B2B image of a “company of the future” and a completed brand book for scaling communications."
+  ]
+ },
+ {
+  "slug": "sigma",
+  "name": "Sigma",
+  "title": "Sigma",
+  "lead": [],
+  "credits": [
+   "Art-director and designer: Pavel Petukhov"
+  ],
+  "cover": {
+   "bg": "#1e1e1e",
+   "h": 770,
+   "w": 770,
+   "src": "sigma-01.jpg",
+   "L": 1080,
+   "S": 1000
+  },
+  "rows": [
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 776.3,
+      "size": "full",
+      "src": "sigma-02.jpg",
+      "L": 2200,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 675,
+      "h": 675,
+      "size": "half",
+      "src": "sigma-03.jpg",
+      "L": 1080,
+      "S": 1000
+     },
+     {
+      "w": 322.5,
+      "h": 322.5,
+      "size": "quarter",
+      "src": "sigma-04.jpg",
+      "L": 1080,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 1025.3,
+      "size": "full",
+      "src": "sigma-05.jpg",
+      "L": 1680,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 322.5,
+      "h": 322.5,
+      "size": "quarter",
+      "src": "sigma-06.jpg",
+      "L": 1080,
+      "S": 1000
+     },
+     {
+      "w": 675,
+      "h": 675,
+      "size": "half",
+      "src": "sigma-07.jpg",
+      "L": 1080,
+      "S": 1000
+     }
+    ]
+   }
+  ],
+  "text": [
+   "Sigma — a creative agency built on rebellion against templates, named after the “sigma male” meme of an independent, self-sufficient individual.",
+   "Objective: logo and identity embodying the sigma philosophy with a rebellious social-media presence.",
+   "Logo concept: a handwritten, deliberately imperfect stroke referencing graffiti and personal signatures, conveying underground spirit and rejection of glossy standards.",
+   "Social identity: eclectic system mixing rough typography, collages, 3D graphics, and vintage textures within a recognizable “sigma atmosphere”; contrasting, sometimes dissonant color palettes.",
+   "Brand book: flexible principles and mood guidelines rather than rigid rules, with recommendations on composition, fonts, and tone, allowing improvisation."
+  ]
+ },
+ {
+  "slug": "ml-agency",
+  "name": "ml.agency",
+  "title": "ml.agency",
+  "lead": [],
+  "credits": [
+   "Art-director: Pavel Petukhov",
+   "Manager: Ekaterina Turina"
+  ],
+  "cover": {
+   "src": "ml-agency-01.jpg",
+   "L": 2100,
+   "S": 1000
+  },
+  "rows": [
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 909.2,
+      "size": "full",
+      "src": "ml-agency-02.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 440,
+      "h": 560.5,
+      "size": "third",
+      "src": "ml-agency-03.jpg",
+      "L": 1400,
+      "S": 1000
+     },
+     {
+      "w": 675,
+      "h": 859.8,
+      "size": "half",
+      "src": "ml-agency-04.jpg",
+      "L": 1400,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 947.3,
+      "size": "full",
+      "src": "ml-agency-05.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 675,
+      "h": 907.6,
+      "size": "half",
+      "src": "ml-agency-06.jpg",
+      "L": 1400,
+      "S": 1000
+     },
+     {
+      "w": 440,
+      "h": 591.6,
+      "size": "third",
+      "src": "ml-agency-07.jpg",
+      "L": 1400,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 1036.4,
+      "size": "full",
+      "src": "ml-agency-08.jpg",
+      "L": 1920,
+      "S": 1000
+     }
+    ]
+   }
+  ],
+  "text": [
+   "ml.agency — a branding agency specializing in communications adapted to the modern consumer, acting as a bridge between brands and their audiences through in-depth market analysis.",
+   "Positioning strategy: a unique selling proposition of “research-based communications,” emphasizing that every project begins with analysis of the market, audience, and competitors.",
+   "Visual system: the dot as a symbol of the primary principle — the foundation of all solutions; identity developed around the dot transforming into graphic patterns, modular systems, and dynamic compositions; strict typography and a minimalist color palette.",
+   "Result: a coherent visual identity reinforcing the agency’s analytical approach and strategic positioning."
+  ]
+ },
+ {
+  "slug": "lammerwein",
+  "name": "Lammerwein",
+  "title": "Lammerwein",
+  "lead": [],
+  "credits": [
+   "Art-director: Pavel Petukhov",
+   "Manager: Ekaterina Turina",
+   "Producer: Liza Donskikh"
+  ],
+  "cover": {
+   "src": "lammerwein-01.jpg",
+   "L": 2200,
+   "S": 1000
+  },
+  "rows": [
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 440,
+      "h": 550,
+      "size": "third",
+      "src": "lammerwein-02.jpg",
+      "L": 1400,
+      "S": 1000
+     },
+     {
+      "w": 675,
+      "h": 843.8,
+      "size": "half",
+      "src": "lammerwein-03.jpg",
+      "L": 1400,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 675,
+      "h": 843.8,
+      "size": "half",
+      "src": "lammerwein-04.jpg",
+      "L": 1400,
+      "S": 1000
+     },
+     {
+      "w": 440,
+      "h": 550,
+      "size": "third",
+      "src": "lammerwein-05.jpg",
+      "L": 1400,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 808.9,
+      "size": "full",
+      "src": "lammerwein-06.jpg",
+      "L": 2200,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 440,
+      "h": 550,
+      "size": "third",
+      "src": "lammerwein-07.jpg",
+      "L": 1400,
+      "S": 1000
+     },
+     {
+      "w": 675,
+      "h": 843.8,
+      "size": "half",
+      "src": "lammerwein-08.jpg",
+      "L": 1400,
+      "S": 1000
+     }
+    ]
+   }
+  ],
+  "text": [
+   "Lammerwein is a premium anti-aging cream with patented Klotho-protein formula for tissue regeneration.",
+   "Objective: build a science-backed cosmeceutical brand emphasizing innovation and natural origin.",
+   "Solution: naming referencing the elixir of youth; antiqua “e” vs. modern sans-serif in logo; gradient palette from Russian natural locations; minimalist packaging for scientific premium positioning focused on clinical efficacy.",
+   "Result: distinctive identity, logo, and packaging conveying premium science-based image of an innovative cosmeceutical product with clear effectiveness focus."
+  ]
+ },
+ {
+  "slug": "idikomne",
+  "name": "Idikomne",
+  "title": "Idikomne",
+  "lead": [],
+  "credits": [
+   "Art-director and designer: Pavel Petukhov"
+  ],
+  "cover": {
+   "bg": "#f8f8f8",
+   "h": 690,
+   "w": 481.4,
+   "src": "idikomne-01.jpg",
+   "L": 1400,
+   "S": 1000
+  },
+  "rows": [
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 322.5,
+      "h": 457.7,
+      "size": "quarter",
+      "src": "idikomne-02.jpg",
+      "L": 1392,
+      "S": 1000
+     },
+     {
+      "w": 675,
+      "h": 957.9,
+      "size": "half",
+      "src": "idikomne-03.jpg",
+      "L": 1392,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 675,
+      "h": 957.9,
+      "size": "half",
+      "src": "idikomne-04.jpg",
+      "L": 1392,
+      "S": 1000
+     },
+     {
+      "w": 322.5,
+      "h": 457.7,
+      "size": "quarter",
+      "src": "idikomne-05.jpg",
+      "L": 1392,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 322.5,
+      "h": 457.7,
+      "size": "quarter",
+      "src": "idikomne-06.jpg",
+      "L": 1392,
+      "S": 1000
+     },
+     {
+      "w": 675,
+      "h": 957.9,
+      "size": "half",
+      "src": "idikomne-07.jpg",
+      "L": 1392,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "three",
+    "items": [
+     {
+      "w": 322.5,
+      "h": 457.7,
+      "size": "quarter",
+      "src": "idikomne-08.jpg",
+      "L": 1400,
+      "S": 1000
+     },
+     {
+      "w": 322.5,
+      "h": 457.7,
+      "size": "quarter",
+      "src": "idikomne-09.jpg",
+      "L": 1392,
+      "S": 1000
+     },
+     {
+      "w": 322.5,
+      "h": 457.7,
+      "size": "quarter",
+      "src": "idikomne-10.jpg",
+      "L": 1392,
+      "S": 1000
+     }
+    ],
+    "bg": "#f8f8f8"
+   }
+  ],
+  "text": [
+   "“Idikomne” — a Moscow-based label hosting music events at the Trekhgornaya Manufactura.",
+   "Objective: develop a bold visual identity that creates a memorable project image and distinguishes the label from competitors in the digital space.",
+   "Solution: a series of dynamic posters with provocative visuals, bold typography, and contrasting color combinations reflecting event energy; an adaptive graphic system scalable for social media (announcements, stories), outdoor advertising, and ticket landing pages; digital strategy emphasizing poster design for viral social-media reach."
+  ]
+ },
+ {
+  "slug": "social-run",
+  "name": "Social Run Comm.",
+  "title": "Social Run Comm.",
+  "lead": [],
+  "credits": [
+   "Designer: Pavel Petukhov"
+  ],
+  "cover": {
+   "bg": "#edeef7",
+   "h": 690,
+   "w": 552,
+   "src": "social-run-01.jpg",
+   "L": 1400,
+   "S": 1000
+  },
+  "rows": [
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 440,
+      "h": 660,
+      "size": "third",
+      "src": "social-run-02.jpg",
+      "L": 1400,
+      "S": 1000
+     },
+     {
+      "w": 675,
+      "h": 979.6,
+      "size": "half",
+      "src": "social-run-03.jpg",
+      "L": 1400,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "three",
+    "items": [
+     {
+      "w": 322.5,
+      "h": 403.1,
+      "size": "quarter",
+      "src": "social-run-04.jpg",
+      "L": 1400,
+      "S": 1000
+     },
+     {
+      "w": 322.5,
+      "h": 403.1,
+      "size": "quarter",
+      "src": "social-run-05.jpg",
+      "L": 1400,
+      "S": 1000
+     },
+     {
+      "w": 322.5,
+      "h": 403.1,
+      "size": "quarter",
+      "src": "social-run-06.jpg",
+      "L": 1400,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "center",
+    "items": [
+     {
+      "w": 440,
+      "h": 550,
+      "size": "third",
+      "src": "social-run-07.jpg",
+      "L": 1400,
+      "S": 1000
+     }
+    ]
+   }
+  ],
+  "text": [
+   "Social Run Comm. — a running community uniting people through shared workouts, activity, and social connection.",
+   "Logo concept: cave-painting imagery as a symbol of the primal energy of running; stylized silhouettes of four runners referencing the club’s founders; minimalist execution with only essential details."
+  ]
+ },
+ {
+  "slug": "white-studios",
+  "name": "White Studios",
+  "title": "White Studios",
+  "lead": [],
+  "credits": [
+   "Art-director: Pavel Petukhov",
+   "Client service: Arsalan Mikhailov"
+  ],
+  "cover": {
+   "src": "white-studios-01.jpg",
+   "L": 2200,
+   "S": 1000
+  },
+  "rows": [
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 1272,
+      "size": "full",
+      "src": "white-studios-02.jpg",
+      "L": 2200,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "equal",
+    "items": [
+     {
+      "w": 675,
+      "h": 419.1,
+      "size": "half",
+      "src": "white-studios-03.jpg",
+      "L": 1400,
+      "S": 1000
+     },
+     {
+      "w": 675,
+      "h": 421.9,
+      "size": "half",
+      "src": "white-studios-04.jpg",
+      "L": 1400,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 1140,
+      "size": "full",
+      "src": "white-studios-05.jpg",
+      "L": 2200,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "equal",
+    "items": [
+     {
+      "w": 675,
+      "h": 421.9,
+      "size": "half",
+      "src": "white-studios-06.jpg",
+      "L": 1400,
+      "S": 1000
+     },
+     {
+      "w": 675,
+      "h": 421.9,
+      "size": "half",
+      "src": "white-studios-07.jpg",
+      "L": 1400,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 1455,
+      "size": "full",
+      "src": "white-studios-08.jpg",
+      "L": 2200,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "center",
+    "items": [
+     {
+      "w": 672,
+      "h": 1427,
+      "size": "half",
+      "src": "white-studios-09.jpg",
+      "L": 1400,
+      "S": 1000
+     }
+    ]
+   }
+  ],
+  "text": [
+   "White Studios — a Moscow rental service for photo studios, locations, and equipment for professional photo and video shoots.",
+   "Objective: create a digital experience that conveys the value of professional studio spaces through a minimalist aesthetic.",
+   "Solution: UX research into booking behavior and the bottlenecks of the rental process; the academic purity of white space with tactile accents of natural textures; a cinematic presentation of studios through fullscreen visuals with a sense of presence; custom typography.",
+   "Result: a website as the digital counterpart of a white cube gallery, bringing brand and product into tactile and visual harmony and setting a new standard of user experience in the segment."
+  ],
+  "bg": "#f4f4f4"
+ },
+ {
+  "slug": "kozha",
+  "name": "Kozha",
+  "title": "Kozha",
+  "lead": [],
+  "credits": [
+   "Designer: Pavel Petukhov"
+  ],
+  "cover": {
+   "bg": "#121212",
+   "h": 675,
+   "w": 675,
+   "src": "kozha-01.jpg",
+   "L": 1080,
+   "S": 1000
+  },
+  "rows": [
+   {
+    "type": "right",
+    "items": [
+     {
+      "w": 675,
+      "h": 675,
+      "size": "half",
+      "src": "kozha-02.jpg",
+      "L": 1080,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "equal",
+    "items": [
+     {
+      "w": 675,
+      "h": 1199.5,
+      "size": "half",
+      "src": "kozha-03.jpg",
+      "L": 1073,
+      "S": 1000
+     },
+     {
+      "w": 675,
+      "h": 1199.5,
+      "size": "half",
+      "src": "kozha-04.jpg",
+      "L": 1073,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 675,
+      "h": 675,
+      "size": "half",
+      "src": "kozha-05.jpg",
+      "L": 1080,
+      "S": 1000
+     },
+     {
+      "w": 322.5,
+      "h": 322.5,
+      "size": "quarter",
+      "src": "kozha-06.jpg",
+      "L": 1080,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "three",
+    "items": [
+     {
+      "w": 322.5,
+      "h": 573.1,
+      "size": "quarter",
+      "src": "kozha-07.jpg",
+      "L": 1073,
+      "S": 1000
+     },
+     {
+      "w": 322.5,
+      "h": 573.1,
+      "size": "quarter",
+      "src": "kozha-08.jpg",
+      "L": 1073,
+      "S": 1000
+     },
+     {
+      "w": 322.5,
+      "h": 573.1,
+      "size": "quarter",
+      "src": "kozha-09.jpg",
+      "L": 1073,
+      "S": 1000
+     }
+    ]
+   }
+  ],
+  "text": [
+   "“Kozha” — a cosmetology and piercing clinic combining a professional approach with an intimate, almost homelike atmosphere, where plants fill the interior with a sense of comfort and safety.",
+   "Objective: create a concise yet expressive logo that conveys the precision of the procedures and reflects the clinic’s underground aesthetic.",
+   "Logo concept: needles as a symbol of medical precision, drawn in thin lines; botanical accents referencing the clinic’s interior and the idea of natural care; a minimalist composition and a restrained color palette.",
+   "Result: a recognizable symbol combining medical precision with a caring atmosphere, and an identity that reflects the essence of the clinic: professionalism without coldness, care with soul."
+  ]
+ },
+ {
+  "slug": "filmway",
+  "name": "Filmway",
+  "title": "Filmway",
+  "lead": [],
+  "credits": [
+   "Art-director & designer: Pavel Petukhov",
+   "Strategy: Denis Ivkin"
+  ],
+  "cover": {
+   "src": "filmway-01.jpg",
+   "L": 2200,
+   "S": 1000
+  },
+  "rows": [
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 436,
+      "h": 589,
+      "size": "third",
+      "src": "filmway-02.jpg",
+      "L": 1392,
+      "S": 1000
+     },
+     {
+      "w": 675,
+      "h": 800,
+      "size": "half",
+      "src": "filmway-03.jpg",
+      "L": 1392,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "full",
+    "items": [
+     {
+      "w": 1380,
+      "h": 787.1,
+      "size": "full",
+      "src": "filmway-04.jpg",
+      "L": 2200,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 440,
+      "h": 550,
+      "size": "third",
+      "src": "filmway-05.jpg",
+      "L": 1168,
+      "S": 1000
+     },
+     {
+      "w": 675,
+      "h": 844,
+      "size": "half",
+      "src": "filmway-06.jpg",
+      "L": 1168,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 675,
+      "h": 843,
+      "size": "half",
+      "src": "filmway-07.jpg",
+      "L": 1168,
+      "S": 1000
+     },
+     {
+      "w": 440,
+      "h": 550,
+      "size": "third",
+      "src": "filmway-08.jpg",
+      "L": 1168,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "bleed",
+    "items": [
+     {
+      "w": 1440,
+      "h": 1000,
+      "size": "bleed",
+      "src": "filmway-09.jpg",
+      "L": 2192,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 440,
+      "h": 550,
+      "size": "third",
+      "src": "filmway-10.jpg",
+      "L": 1168,
+      "S": 1000
+     },
+     {
+      "w": 675,
+      "h": 843,
+      "size": "half",
+      "src": "filmway-11.jpg",
+      "L": 1168,
+      "S": 1000
+     }
+    ]
+   },
+   {
+    "type": "two",
+    "items": [
+     {
+      "w": 675,
+      "h": 843,
+      "size": "half",
+      "src": "filmway-12.jpg",
+      "L": 1169,
+      "S": 1000
+     },
+     {
+      "w": 440,
+      "h": 550,
+      "size": "third",
+      "src": "filmway-13.jpg",
+      "L": 1168,
+      "S": 1000
+     }
+    ]
+   }
+  ],
+  "text": [
+   "Filmway Family — a union of the Filmway video production company and the MOST creative agency: a single ecosystem with distinct roles and a synergy of structure and creativity.",
+   "Objective: develop a shared creative idea that unites the two brands within one philosophy, update their identities, and create a flexible visual communication system for the whole structure.",
+   "Solution: the “Family” concept. Filmway is the “adult,” responsible for process and quality; MOST is the “child,” in charge of creativity and experimentation.",
+   "Visual system: Filmway is built on the image of a conveyor, with strict lines, modular grids, a three-color palette, and a monospaced typeface. MOST is built on toy blocks, with bright colors, dynamic shapes, and playful compositions.",
+   "Result: a cohesive Filmway Family ecosystem that is clear to the market, with each brand made more recognizable through distinct visual codes."
+  ]
+ }
+]

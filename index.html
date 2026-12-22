@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pavel Petukhov — art and design director</title>
+<meta name="description" content="Independent art and design director. Visual languages for brands, complex design systems and design team leadership.">
+<link rel="stylesheet" href="fonts.css?v=17">
+<link rel="stylesheet" href="style.css?v=17">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- Шапка закреплена и лежит поверх контента и футера -->
+<header class="header">
+  <a class="header__left" href="about.html">About</a>
+  <a class="header__logo" id="logo" href="index.html"><img src="img/logo.svg" width="48" height="42" alt="Pavel Petukhov — home"></a>
+  <a class="header__right" id="contacts-link" href="#contacts" aria-controls="contacts">Contacts</a>
+</header>
+
+<div class="stage">
+  <main class="page" id="page">
+    <div class="page__inner" id="page-inner">
+
+      <div class="screen">
+        <section class="hero">
+          <div class="hero__photo">
+            <img src="img/portrait.jpg" width="700" height="933" alt="Portrait of Pavel Petukhov">
+          </div>
+          <h1 class="hero__intro">Hello, I’m independent art and design director. I create intellectual assets that transform artistic value into commercial capital, focusing on developing visual languages for brands, creating complex design systems and leading design teams.</h1>
+        </section>
+      </div>
+
+      <!-- Порядок карточек = порядок кейсов по горизонтали. По колонкам их раскладывает main.js -->
+      <section class="works" id="works" aria-label="Projects">
+        <article class="card">
+          <a class="card__link" href="skyrus.html">
+            <span class="card__cover" style="aspect-ratio:440/287"><img src="img/skyrus.jpg" alt=""></span>
+            <h2 class="card__title">Skyrus Pro</h2>
+            <p class="card__text">Debut of a tech brand in the oil and gas industry</p>
+          </a>
+        </article>
+        <article class="card">
+          <a class="card__link" href="sigma.html">
+            <span class="card__cover" style="aspect-ratio:1"><img src="img/sigma.jpg" alt=""></span>
+            <h2 class="card__title">Sigma</h2>
+            <p class="card__text">Sigma — a creative agency built on rebellion against templates, named after the “sigma male” meme of an independent, self-sufficient individual.</p>
+          </a>
+        </article>
+        <article class="card">
+          <a class="card__link" href="white-studios.html">
+            <span class="card__cover" style="aspect-ratio:440/330"><img src="img/white-studios.jpg" alt=""></span>
+            <h2 class="card__title">White Studios</h2>
+            <p class="card__text">Studio rental as an intimate journey through spaces</p>
+          </a>
+        </article>
+        <article class="card">
+          <a class="card__link" href="filmway.html">
+            <span class="card__cover" style="aspect-ratio:440/330"><img src="img/filmway.jpg" alt=""></span>
+            <h2 class="card__title">Filmway</h2>
+            <p class="card__text">Structure and creativity in one family</p>
+          </a>
+        </article>
+        <article class="card">
+          <a class="card__link" href="ml-agency.html">
+            <span class="card__cover" style="aspect-ratio:440/416"><img src="img/ml-agency.jpg" alt=""></span>
+            <h2 class="card__title">ml.agency</h2>
+            <p class="card__text">For those who value analytics and considered decisions</p>
+          </a>
+        </article>
+        <article class="card">
+          <a class="card__link" href="lammerwein.html">
+            <span class="card__cover" style="aspect-ratio:440/550"><img src="img/lammerwein.jpg" alt=""></span>
+            <h2 class="card__title">Lammerwein</h2>
+            <p class="card__text">The elixir of youth for the 21st century</p>
+          </a>
+        </article>
+        <article class="card">
+          <a class="card__link" href="idikomne.html">
+            <span class="card__cover" style="aspect-ratio:440/622"><img src="img/idikomne.jpg" alt=""></span>
+            <h2 class="card__title">Idi ko mne</h2>
+            <p class="card__text">An adaptive identity for different styles of music</p>
+          </a>
+        </article>
+        <article class="card">
+          <a class="card__link" href="social-run.html">
+            <span class="card__cover" style="aspect-ratio:440/550"><img src="img/social-run.jpg" alt=""></span>
+            <h2 class="card__title">Social Run Comm.</h2>
+            <p class="card__text">The primal energy of running</p>
+          </a>
+        </article>
+        <article class="card">
+          <a class="card__link" href="kozha.html">
+            <span class="card__cover" style="aspect-ratio:1"><img src="img/kozha.jpg" alt=""></span>
+            <h2 class="card__title">Kozha</h2>
+            <p class="card__text">Underground cosmetology</p>
+          </a>
+        </article>
+      </section>
+
+    </div>
+  </main>
+  <!-- Ход прокрутки, за который выезжает футер. Высоту задаёт main.js -->
+  <div class="runway" id="runway" aria-hidden="true"></div>
+</div>
+
+<footer class="footer" id="contacts" tabindex="-1" aria-label="Contacts">
+  <div class="footer__columns">
+    <section class="footer__group">
+      <h2 class="footer__caption">Contacts</h2>
+      <p>Mail<br><a href="mailto:petukhov.p.k@gmail.com">petukhov.p.k@gmail.com</a></p>
+      <p>Telephone<br><a href="tel:+79152846800">+7 915 284 6800</a></p>
+    </section>
+    <section class="footer__group">
+      <h2 class="footer__caption">Social</h2>
+      <p>Instagram<br><a href="https://www.instagram.com/petukhov_p" target="_blank" rel="noopener">@petukhov_p</a></p>
+      <p>Telegram<br><a href="https://t.me/petukhov_p" target="_blank" rel="noopener">@petukhov_p</a></p>
+    </section>
+  </div>
+  <p class="footer__copy">©2026</p>
+</footer>
+
+<script src="main.js?v=17"></script>
+</body>
+</html>
