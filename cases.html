@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Кейсы — Павел Петухов</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Внедрение AI, обновление брендов и развитие дизайн-команды: три кейса Павла Петухова.">
+<link rel="stylesheet" href="fonts.css?v=18">
+<link rel="stylesheet" href="style.css?v=18">
+<style>
+/* Кегли и отступы — из общей системы сайта: 48 / 30 / 20 / 14 */
+html { scroll-behavior: smooth; }
+/* белая полоса под шапкой, чтобы текст не заходил под логотип; футер поверх неё */
+body::before { content: ""; position: fixed; inset: 0 0 auto; z-index: 1; height: var(--header); background: var(--white); }
+.nowrap { white-space: nowrap; }
+.cases { padding: calc(var(--header) + 90px) var(--margin) var(--to-footer); }
+.cases h3 { font: inherit; font-size: 14px; color: var(--grey); margin-bottom: 4px; }
+.cases__intro { display: grid; gap: 36px; padding-bottom: 80px; }
+.cases__intro h1 { max-width: 22em; text-wrap: balance; }
+.cases__nav { display: grid; font-size: 20px; }
+.cases__nav a { display: grid; grid-template-columns: 2em 1fr; padding: 12px 0; border-top: 1px solid #d9d9d9; }
+.cases__nav a:last-child { border-bottom: 1px solid #d9d9d9; }
+.cases__nav span:first-child { color: var(--grey); }
+.case { display: grid; gap: 30px; padding: 30px 0 80px; border-top: 1px solid var(--black); scroll-margin-top: var(--header); }
+.case__head { display: grid; gap: 12px; align-content: start; }
+.case__head h2 { text-wrap: balance; }
+.case__label, .case__role { font-size: 14px; color: var(--grey); }
+.case__body { display: grid; gap: 30px; min-width: 0; font-size: 20px; }
+.case__body p, .case__body li { max-width: 34em; }
+.case__facts { display: flex; flex-wrap: wrap; gap: 24px var(--gutter); }
+.case__facts > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; flex: 1 1 0; min-width: 130px; }
+.case__facts dt { font-size: 14px; color: var(--grey); }
+.case__facts dd { font-size: 48px; line-height: 1.2; white-space: nowrap; }
+.case ul { display: grid; gap: 12px; padding: 0; list-style: none; }
+.case li { position: relative; padding-left: 1.2em; }
+.case li::before { content: "–"; position: absolute; left: 0; color: var(--grey); }
+.cases__more { padding-top: 30px; border-top: 1px solid var(--black); }
+.cases__more a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+@media (min-width: 1024px) {
+  .cases__intro h1 { font-size: 48px; line-height: 1.2; }
+  .case { grid-template-columns: 1fr 1fr; gap: var(--gutter); }
+  .case__head { position: sticky; top: calc(var(--header) + 30px); align-self: start; padding-right: 30px; }
+}
+@media (max-width: 767px) { .case__facts dd { font-size: 40px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print { body::before { display: none; } .cases { padding: 0; } .case__head { position: static; } }
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="header">
+  <a class="header__left" href="about.html">About</a>
+  <a class="header__logo" id="logo" href="index.html"><img src="img/logo.svg" width="48" height="42" alt="Pavel Petukhov — home"></a>
+  <a class="header__right" id="contacts-link" href="#contacts" aria-controls="contacts">Contacts</a>
+</header>
+
+<div class="stage">
+  <main class="page" id="page">
+    <div class="page__inner" id="page-inner">
+      <div class="cases">
+        <section class="cases__intro">
+          <h1>Три кейса: внедрение AI, обновление брендов и развитие дизайн-команды</h1>
+          <nav class="cases__nav" aria-label="Кейсы">
+            <a href="#ai"><span>1</span><span>AI-пайплайн и дизайн-система для iGaming-платформы</span></a>
+            <a href="#brands"><span>2</span><span>Обновление бренда One Run и арт-дирекшн 6 спортивных брендов</span></a>
+            <a href="#team"><span>3</span><span>Перестройка дизайн-отдела</span></a>
+          </nav>
+        </section>
+
+        <article class="case" id="ai">
+          <header class="case__head">
+            <p class="case__label">Кейс 1</p>
+            <h2>AI-пайплайн и дизайн-система для iGaming-платформы</h2>
+            <p class="case__role">Design Director, 2025–2026<br>Проект под NDA, поэтому без названия</p>
+          </header>
+          <div class="case__body">
+            <dl class="case__facts">
+              <div><dt>скорость производства контента</dt><dd>×3</dd></div>
+              <div><dt>стоимость контента</dt><dd>−30%</dd></div>
+              <div><dt>канала на одной дизайн-системе</dt><dd>4</dd></div>
+            </dl>
+            <section>
+              <h3>Задача</h3>
+              <p>Платформа готовилась выйти на рынок за 6 месяцев. Нужно было собрать дизайн-команду, спроектировать продукт и запустить производство контента для маркетинга и ретеншна.</p>
+            </section>
+            <section>
+              <h3>Что сделал</h3>
+              <ul>
+                <li>Выстроил повторяемый AI-процесс: бриф, генерация, отбор, бренд-контроль, масштабирование. Финальное качество и соответствие бренду проверяет человек.</li>
+                <li>Автоматизировал с помощью AI ресайзы и локализацию: из одного утверждённого макета команда получает версии под разные форматы и языки.</li>
+                <li>Собрал команду из дизайнеров, AI-креаторов и верстальщиков и встроил AI-инструменты в её ежедневную работу.</li>
+                <li>Создал модульную дизайн-систему для CMS и Retention. CRM и маркетинг сами собирают из неё коммуникации для 4 каналов: продукт, email, соцсети, Telegram.</li>
+                <li>Спроектировал UI продукта и библиотеку компонентов с состояниями и гайдлайнами.</li>
+              </ul>
+            </section>
+            <section>
+              <h3>Результат</h3>
+              <p>Контент производится в 3 раза быстрее и стоит на 30% дешевле. Для типовых коммуникаций больше не нужен отдельный дизайн.</p>
+            </section>
+          </div>
+        </article>
+
+        <article class="case" id="brands">
+          <header class="case__head">
+            <p class="case__label">Кейс 2</p>
+            <h2>Обновление бренда One Run и <span class="nowrap">арт-дирекшн</span> 6 спортивных брендов</h2>
+            <p class="case__role">Creative &amp; Art Director, Hero League, 2020–2022</p>
+          </header>
+          <div class="case__body">
+            <dl class="case__facts">
+              <div><dt>спортивных брендов параллельно</dt><dd>6</dd></div>
+              <div><dt>команда на весь портфель</dt><dd>1</dd></div>
+            </dl>
+            <section>
+              <h3>Задача</h3>
+              <p>Обновить айдентику One Run, самого массового забега в мире, и вести визуальное направление всего портфеля компании.</p>
+            </section>
+            <section>
+              <h3>Что сделал</h3>
+              <ul>
+                <li>Обновил айдентику One Run и развернул её на все носители: кампании, сайты, навигацию, одежду, медали и стартовые пакеты.</li>
+                <li>Руководил дизайном 6 брендов: кампании, сайты, соцсети, оформление событий и партнёрские активации.</li>
+                <li>Отвечал за арт-дирекшн рекламных фото- и видеосъёмок, от концепции до результата.</li>
+              </ul>
+            </section>
+            <section>
+              <h3>Результат</h3>
+              <p>One Run получил единую визуальную систему от digital до физических носителей, а 6 брендов развивались параллельно силами одной команды.</p>
+            </section>
+          </div>
+        </article>
+
+        <article class="case" id="team">
+          <header class="case__head">
+            <p class="case__label">Кейс 3</p>
+            <h2>Перестройка дизайн-отдела</h2>
+            <p class="case__role">Creative &amp; Art Director, Hero League, 2020–2022</p>
+          </header>
+          <div class="case__body">
+            <dl class="case__facts">
+              <div><dt>скорость производства</dt><dd>до ×2</dd></div>
+              <div><dt>внешних коммерческих проекта</dt><dd>3</dd></div>
+            </dl>
+            <section>
+              <h3>Задача</h3>
+              <p>Дизайн, закупки, производство и маркетинг не были связаны общей системой. Нужно было наладить процесс, усилить команду и поднять качество.</p>
+            </section>
+            <section>
+              <h3>Что сделал</h3>
+              <ul>
+                <li>Пересобрал отдел в команду из 6 человек: дизайнеры, копирайтеры, иллюстраторы и 3D-художники.</li>
+                <li>Ввёл трафик-менеджмент, структурированные брифы, дизайн-ревью и контроль качества.</li>
+                <li>Связал работу отдела с закупками, производством и маркетингом и синхронизировал её с графиком событий и кампаний.</li>
+              </ul>
+            </section>
+            <section>
+              <h3>Результат</h3>
+              <p>Среднее время производства сократилось до 2 раз. Команда смогла брать внешние заказы и выполнила 3 коммерческих проекта.</p>
+            </section>
+          </div>
+        </article>
+
+        <p class="cases__more"><a href="index.html">Смотреть портфолио</a></p>
+      </div>
+    </div>
+  </main>
+  <div class="runway" id="runway" aria-hidden="true"></div>
+</div>
+
+<footer class="footer" id="contacts" tabindex="-1" aria-label="Contacts">
+  <div class="footer__columns">
+    <section class="footer__group">
+      <h2 class="footer__caption">Contacts</h2>
+      <p>Mail<br><a href="mailto:petukhov.p.k@gmail.com">petukhov.p.k@gmail.com</a></p>
+      <p>Telephone<br><a href="tel:+79152846800">+7 915 284 6800</a></p>
+    </section>
+    <section class="footer__group">
+      <h2 class="footer__caption">Social</h2>
+      <p>Instagram<br><a href="https://www.instagram.com/petukhov_p" target="_blank" rel="noopener">@petukhov_p</a></p>
+      <p>Telegram<br><a href="https://t.me/petukhov_p" target="_blank" rel="noopener">@petukhov_p</a></p>
+    </section>
+  </div>
+  <p class="footer__copy">©2026</p>
+</footer>
+
+<script src="main.js?v=18"></script>
+</body>
+</html>
